@@ -1,4 +1,5 @@
 # Advising Log Tool 🗂️✍️
+<img src="redact.png" width="500" height="600">
 
 A lightweight web app for maintaining **student advising notes**.  
 It has two main components:
